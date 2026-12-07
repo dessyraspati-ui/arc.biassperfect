@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkout – ARC.BIAS</title>
+<meta name="description" content="Isi data pengiriman dan kirim pesananmu ke admin ARC.BIAS lewat WhatsApp.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="checkout">
+<header><div class="wrap bar">
+ <a class="logo" href="index.html">ARC<span>.</span>BIAS</a>
+ <button class="burger" id="burger" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+ <nav id="nav"><a href="index.html">Beranda</a><div class="dd"><a href="product.html" class="ddt " aria-haspopup="true">Products <i class="fa-solid fa-chevron-down"></i></a><div class="ddm"><div class="ddp"><div class="ddi"><a href="product.html?k=keychain">Keychain</a><div class="dds"><a href="product.html?k=keychain&amp;s=girl">Girl Group</a><a href="product.html?k=keychain&amp;s=boy">Boy Group</a></div></div><div class="ddi"><a href="product.html?k=pin">Deco Pin</a><div class="dds"><a href="product.html?k=pin&amp;s=girl">Girl Group</a><a href="product.html?k=pin&amp;s=boy">Boy Group</a></div></div><div class="ddi"><a href="product.html?k=mirror">Hand Mirror</a><div class="dds"><a href="product.html?k=mirror&amp;s=girl">Girl Group</a><a href="product.html?k=mirror&amp;s=boy">Boy Group</a></div></div><div class="ddi"><a href="product.html?k=other">Other Merchandise</a><div class="dds"><a href="product.html?k=other&amp;s=poster">Poster</a><a href="product.html?k=other&amp;s=photocard">Photocard Deco</a></div></div><a class="all" href="product.html">All Products</a></div></div></div><a href="ulasan.html">Ulasan</a><a href="cara-order.html">Cara Order</a><a href="tentang.html">Tentang</a><a href="kontak.html">Kontak</a></nav>
+ <button class="iconbtn" id="sbtn" aria-label="Cari produk"><i class="fa-solid fa-magnifying-glass"></i></button>
+ <button class="cartbtn" id="cartbtn" aria-label="Buka keranjang"><i class="fa-solid fa-bag-shopping"></i> <b id="cc">0</b></button>
+</div></header>
+<main id="app">
+<noscript><section><div class="wrap"><p class="sub">Aktifkan JavaScript di browser kamu untuk melihat halaman ini.</p></div></section></noscript>
+</main>
+<footer><div class="wrap">
+ <div class="cols3">
+  <div><div class="logo">ARC<span style="color:var(--pink2)">.</span>BIAS</div><p style="margin-top:8px">Some passions deserve to be carried everywhere. A little piece of your favorite world, made part of your everyday style</p></div>
+  <div><h3>Belanja</h3><a href="product.html">Semua Produk</a><a href="product.html?k=keychain">Keychain</a><a href="product.html?k=pin">Deco Pin</a><a href="product.html?k=mirror">Hand Mirror</a><a href="product.html?k=other">Other Merchandise</a><a href="ulasan.html">Ulasan Pembeli</a></div>
+  <div><h3>Bantuan</h3><a href="cara-order.html">Cara Order</a><a href="tentang.html">Tentang Kami</a></div>
+  <div><h3>Kontak</h3><a href="kontak.html">FAQ &amp; Kontak</a><a data-shop-href="tiktok" href="https://www.tiktok.com/@arc.biass" target="_blank" rel="noopener"><i class="fa-brands fa-tiktok"></i> TikTok @arc.biass</a><a data-shop-href="market" href="https://shopee.co.id/arc.biass" target="_blank" rel="noopener"><i class="fa-solid fa-store"></i> Shopee @arc.biass</a><a data-shop-href="wa" href="https://wa.me/6282147586091" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a><a data-shop-href="ig" href="https://www.instagram.com/arc.biass" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i> Instagram @arc.biass</a></div>
+ </div>
+ <p class="copy">© 2026 ARC.BIAS. Semua nama grup adalah milik masing-masing; ARC.BIAS toko penggemar independen.</p>
+</div></footer>
+<aside id="drawer" aria-label="Keranjang"><div class="hd"><h3>Keranjang kamu</h3><button id="closec" aria-label="Tutup" style="background:none;font-size:1.4rem">✕</button></div><div id="items"></div><div class="ft"><div class="row"><b>Total</b><b id="tot" style="font-family:Fredoka;font-size:1.3rem">Rp0</b></div><button class="btn" id="checkout">Lanjut ke checkout</button></div></aside>
+<div id="veil"></div><div id="toast"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.14.5/dist/sweetalert2.all.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="images.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
